@@ -16,7 +16,7 @@
 ### 🧑‍💻 About me
 
 - 🇪🇸 Based in **Spain**
-- 🔭 Building backends with **Python / FastAPI** and Android apps with **Kotlin**
+- 🔭 Building backends with **Python / FastAPI** and Android apps with **Kotlin**, **React Native** and **.NET MAUI**
 - 🦀 Having fun with **Rust**
 - 🧩 Tinkering with **Odoo** plugins and small side projects
 - 💬 Ask me about APIs, Android or anything code related
