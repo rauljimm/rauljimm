@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/rauljimm/courage-terminal"><img src="courage-terminal.gif" alt="courage-terminal: Courage the Cowardly Dog animated behind a kitty terminal" width="100%" /></a>
+  <a href="https://github.com/rauljimm/courage-terminal"><img src="https://raw.githubusercontent.com/rauljimm/rauljimm/main/courage-terminal.gif" alt="courage-terminal: Courage the Cowardly Dog animated behind a kitty terminal" width="100%" /></a>
 </p>
 
 <p align="center">
